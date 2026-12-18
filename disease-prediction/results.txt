@@ -1,0 +1,48 @@
+/tmp/mlvenv/lib/python3.12/site-packages/sklearn/svm/_base.py:236: FutureWarning: The `probability` parameter was deprecated in 1.9 and will be removed in version 1.11. Use `CalibratedClassifierCV(SVC(), ensemble=False)` instead of `SVC(probability=True)`
+  warnings.warn(
+(768, 8) positive rate: 0.349
+
+=== Logistic Regression ===
+Confusion matrix:
+ [[75 25]
+ [16 38]]
+              precision    recall  f1-score   support
+
+     healthy       0.82      0.75      0.79       100
+    diabetic       0.60      0.70      0.65        54
+
+    accuracy                           0.73       154
+   macro avg       0.71      0.73      0.72       154
+weighted avg       0.75      0.73      0.74       154
+
+ROC-AUC: 0.8126
+
+=== Random Forest ===
+Confusion matrix:
+ [[77 23]
+ [16 38]]
+              precision    recall  f1-score   support
+
+     healthy       0.83      0.77      0.80       100
+    diabetic       0.62      0.70      0.66        54
+
+    accuracy                           0.75       154
+   macro avg       0.73      0.74      0.73       154
+weighted avg       0.76      0.75      0.75       154
+
+ROC-AUC: 0.8306
+
+=== SVM (RBF) ===
+Confusion matrix:
+ [[73 27]
+ [15 39]]
+              precision    recall  f1-score   support
+
+     healthy       0.83      0.73      0.78       100
+    diabetic       0.59      0.72      0.65        54
+
+    accuracy                           0.73       154
+   macro avg       0.71      0.73      0.71       154
+weighted avg       0.75      0.73      0.73       154
+
+ROC-AUC: 0.8139
